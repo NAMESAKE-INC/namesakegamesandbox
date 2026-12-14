@@ -102341,7 +102341,7 @@ p=l!==B.j0
 o=!p||l===B.j1?"Add namesake to your home screen":"Add namesake to your computer"
 n=t.p
 o=A.bh(A.b([B.alR,B.ad_,A.ev(A.ai(o,m,m,m,m,m,m,m,A.ap(m,m,B.p,m,m,m,m,m,m,m,m,20,m,m,B.u,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),1),B.DL],n),B.l,B.n,B.k,0)
-return A.aRz(m,B.h,new A.fh(new A.aj(0,460,0,r.a.b-40),A.bR(B.Z,A.b([A.jF(A.aN(A.b([o,B.k6,A.ai(!p||l===B.j1?"Gives you \u201cone tap\u201d access to the game so you never miss a day.":"One click to today's puzzle, in its own window \u2014 never miss a day.",m,m,m,m,m,m,m,B.age,m,m,m),B.nN,s],n),B.a3,B.n,B.ao,0),m,B.NZ),A.hf(m,A.ui(m,m,B.Pa,m,m,new A.aiW(a),m,A.uj(m,B.qg,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),"Close"),m,m,m,8,8,m)],n),B.t,B.H),m),m,m,m,B.iA,B.Dc,m,new A.d3(q,B.r),B.h)}}
+return A.aRz(m,B.h,new A.fh(new A.aj(0,460,0,r.a.b-40),A.bR(B.Z,A.b([A.jF(A.aN(A.b([o,B.k6,A.ai(!p||l===B.j1?"Gives you \u201cone tap\u201d access to the game so you never miss a day.":"Gives you \u201cone click\u201d access to the game, in its own window, so you never miss a day.",m,m,m,m,m,m,m,B.age,m,m,m),B.nN,s],n),B.a3,B.n,B.ao,0),m,B.NZ),A.hf(m,A.ui(m,m,B.Pa,m,m,new A.aiW(a),m,A.uj(m,B.qg,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),"Close"),m,m,m,8,8,m)],n),B.t,B.H),m),m,m,m,B.iA,B.Dc,m,new A.d3(q,B.r),B.h)}}
 A.aiW.prototype={
 $0(){return A.hq(this.a,!1).ew()},
 $S:0}
