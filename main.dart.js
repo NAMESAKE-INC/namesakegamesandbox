@@ -102986,7 +102986,7 @@ m.q4(a,b)},
 atc(a){var s,r,q=this.c,p=q.b
 if(q.a.length!==6)return
 if(p!==A.du(A.hc(new A.b6(Date.now(),0,!1))))return
-if(p<A.du(A.cz(2026,12,6,0,0,0,0)))return
+if(p<A.du(A.cz(2026,12,15,0,0,0,0)))return
 s=a.Q
 if(s==null||s.y.aj(p))return
 a.vI(p,this.b.gEY())
@@ -103669,7 +103669,7 @@ k=q.r
 A:{if(B.lQ===k){q=a5.ay0(q.e,q.f)
 break A}if(B.rg===k&&m!=null){q=new A.TI(m,new A.aG5(a5,o,m),a6)
 break A}q=a6
-break A}j=n&&o>=A.du(A.cz(2026,12,6,0,0,0,0))
+break A}j=n&&o>=A.du(A.cz(2026,12,15,0,0,0,0))
 i=Math.max(355,a8/1.8)
 h=A.iW(a6,"www.ko-fi.com","namesakegame",a6,a6,"https")
 g="namesake #"+s.c.b+" "+A.aRw(a6).kb(A.aYu(s.c.b))
@@ -105317,7 +105317,7 @@ if(q==null)q=B.a7e
 s=r?null:s.y
 if(s==null)s=B.a79
 r=A.du(A.hc(new A.b6(Date.now(),0,!1)))
-return A.b7W(s,q,A.du(A.cz(2026,12,6,0,0,0,0)),r)},
+return A.b7W(s,q,A.du(A.cz(2026,12,15,0,0,0,0)),r)},
 yy(a){return this.aBP(a)},
 aBP(a){var s=0,r=A.w(t.W3),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f
 var $async$yy=A.x(function(b,c){if(b===1){o.push(c)
